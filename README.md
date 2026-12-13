@@ -1,5 +1,9 @@
 # Pink tint on a Radeon RX 560 DVI display in macOS Tahoe
 
+> **Original work and credits**
+>
+> The [published `patch-edid.rb` example](https://gist.github.com/adaugherity/7435890) is **adaugherity’s** fork of **BugRoger’s** script. **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). This guide describes the RX 560 DVI case.
+
 A step-by-step guide to fixing the pink/magenta color tint issue on DVI monitors connected to an **AMD Radeon RX 560** (and potentially other Polaris GPUs) running **macOS Tahoe**.
 
 ---
