@@ -4,6 +4,8 @@
 >
 > The [published `patch-edid.rb` example](https://gist.github.com/adaugherity/7435890) is **adaugherity’s** fork of **BugRoger’s** script. **headkaze (Ben Baker)** develops [Hackintool](https://github.com/benbaker76/Hackintool). This guide describes the RX 560 DVI case.
 
+[![guide · Tahoe](https://img.shields.io/badge/guide-Tahoe-166b72?style=flat)](https://github.com/kaoskinkae/Pink-RX560-DVI-macOS-Tahoe#readme)
+
 A step-by-step guide to fixing the pink/magenta color tint issue on DVI monitors connected to an **AMD Radeon RX 560** (and potentially other Polaris GPUs) running **macOS Tahoe**.
 
 ---
