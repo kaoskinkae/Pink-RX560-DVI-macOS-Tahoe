@@ -52,3 +52,5 @@ If the image worsens, remove only the profile you added, restore any previous ve
 ## Reference path
 
 <img width="914" height="462" alt="Screenshot" src="https://github.com/user-attachments/assets/3bb133f9-b451-4994-863e-600f2931160e" />
+
+[![GitHub · kaoskinkae | YouTube · Hackintosh España — More than a club...](https://raw.githubusercontent.com/kaoskinkae/kaoskinkae/main/assets/signature.svg)](https://www.youtube.com/channel/UC9ZWGmlQehkUruNIhNRYwBw)
